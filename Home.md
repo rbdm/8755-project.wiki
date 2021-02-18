@@ -6,7 +6,7 @@ With a multitude of applications, machine-automated image restoration tasks enjo
 While published image restoration models are usually benchmarked on datasets with similar degradation type, we will perform experiments on real old and degraded photos scraped from the internet.
 
 ### Results Summary
-1. Attempt to induce multimodality in the produced colors by implementing [this paper](https://arxiv.org/abs/1903.05628) on mode-seeking regularization (Mao et al. 2019):
+1. Attempt to induce multimodality in the produced colors, by implementing [this paper](https://arxiv.org/abs/1903.05628) on mode-seeking GAN regularization (Mao et al. 2019):
 > [[https://github.com/rbdm/8755-project/blob/main/wiki/MSGAN_b.png|alt=result1|width=400px]]
 
 2. Attempt to enhance the colorfulness of known robust colorization training (DeOldify) by fine-tuning the GAN training:
@@ -17,7 +17,7 @@ with highest colorfulness score:
 
 > [[https://github.com/rbdm/8755-project/blob/main/wiki/colorfulness.png|alt=result2|width=500px]]
 
-3. We then implement some of the latest papers on image restoration with state-of-the-art result, choose the best performing one, and implement a pipeline for end-to-end restoration:
+3. We then implement some of the latest papers on image restoration with state-of-the-art results, choose the best performing one, and implement a pipeline for end-to-end restoration:
 
 > [[https://github.com/rbdm/8755-project/blob/main/wiki/final.png|alt=result3|width=500px]]
 
